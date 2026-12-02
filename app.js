@@ -1,7 +1,7 @@
 // Replace blank KYC values with the exact details on file before publishing.
 const BUSINESS = {
   brand: 'Thivyanand Digital', legal: 'Thivyanand',
-  address: '', email: '', phone: '', domain: '', jurisdiction: '',
+  address: '', email: '', phone: '', domain: 'ad-service-ten.vercel.app', jurisdiction: '',
   hours: 'Monday–Saturday, 10:00 AM–6:00 PM IST'
 };
 // Paste the live Razorpay Payment Link URLs here. Empty values disable checkout safely.
@@ -11,7 +11,7 @@ const PAYMENT_LINKS = {
   pro: ''
 };
 // Add the Web3Forms access key from your Web3Forms dashboard before enabling submissions.
-const WEB3FORMS_ACCESS_KEY = '';
+const WEB3FORMS_ACCESS_KEY = '5679bb13-4803-44cf-a26a-89c9078f08b0';
 const plans = [
   {key:'starter',name:'Starter Ad Setup & Audit',tag:'A clear starting point',inr:'₹1,499',usd:'$19 USD',period:'One-time',features:['Full ad account audit','Single-platform campaign setup (Meta or Google)','2 custom performance ad creatives','Basic pixel / conversion check']},
   {key:'growth',name:'Growth Campaign Plan',tag:'Consistent, focused management',inr:'₹4,999',usd:'$59 USD',period:'per month',featured:true,features:['Management for 1 platform (Meta or Google / YouTube)','5 custom ad creatives per month','Audience A/B testing','Bi-weekly performance reports']},
