@@ -1,7 +1,7 @@
 // Replace blank KYC values with the exact details on file before publishing.
 const BUSINESS = {
   brand: 'Thivyanand Digital', legal: 'Thivyanand',
-  address: '', email: '', phone: '', domain: 'ad-service-ten.vercel.app', jurisdiction: '',
+  address: '', email: 'thivyanang90@gmail.com', phone: '+91-7305788448', domain: 'ad-service-ten.vercel.app', jurisdiction: 'Coimbatore, Tamil Nadu',
   hours: 'Monday–Saturday, 10:00 AM–6:00 PM IST'
 };
 // Paste the live Razorpay Payment Link URLs here. Empty values disable checkout safely.
