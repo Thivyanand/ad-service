@@ -6,9 +6,9 @@ const BUSINESS = {
 };
 // Paste the live Razorpay Payment Link URLs here. Empty values disable checkout safely.
 const PAYMENT_LINKS = {
-  starter: '',
-  growth: '',
-  pro: ''
+  starter: 'https://rzp.io/rzp/xWq7XlFw',
+  growth: 'https://rzp.io/rzp/7HNWg6H',
+  pro: 'https://rzp.io/rzp/gh5MHnwA'
 };
 // Add the Web3Forms access key from your Web3Forms dashboard before enabling submissions.
 const WEB3FORMS_ACCESS_KEY = '5679bb13-4803-44cf-a26a-89c9078f08b0';
